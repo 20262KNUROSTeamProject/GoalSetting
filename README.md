@@ -2,7 +2,7 @@
 
 ## 1. 개요
 
-본 패키지는 경북대학교 건물 안내 및 짐 운반 로봇 프로젝트에서 **사용자의 요청을 입력받아 목적지 이동부터 요금 계산 및 짐 수령 확인까지 관리하는 Goal Setting 기능**을 담당한다.
+본 패키지는 **사용자의 요청을 입력받아 목적지 이동부터 요금 계산 및 짐 수령 확인까지 관리하는 Goal Setting 기능**을 담당한다.
 
 사용자가 목적지와 짐 무게를 입력하면 목적지까지의 예상 요금을 계산하고, 사용자의 승인 후 Nav2에 이동 목표를 전달한다. 주행 중에는 로봇의 위치 정보를 이용하여 이동 거리와 진행 상황을 확인하며, 목적지 도착 후에는 PIN 인증을 통해 짐 수령 여부를 확인한다.
 
@@ -26,7 +26,6 @@
 | OS | Ubuntu 22.04 |
 | ROS 2 | Iron |
 | Language | Python 3 |
-| Build System | colcon |
 | Navigation | Nav2 |
 | Localization | AMCL |
 
@@ -80,7 +79,7 @@ my_ws/src/
 | 기본요금 | 3kg 이하: 0원 |
 | 기본요금 | 3kg 초과 ~ 6kg 이하: 300원 |
 | 기본요금 | 6kg 초과 ~ 10kg 이하: 500원 |
-| 거리요금 | 50m 단위로 100원 추가 |
+| 거리요금 | 0.15m 단위로 100원 추가 (가상환경 기준) |
 
 - 최대 허용 짐 무게: 10kg
 - 예상 요금은 현재 위치와 목적지 사이의 직선거리를 기준으로 계산한다.
@@ -237,21 +236,15 @@ ros2 run goalsetting goalsetting_client
 
 ## 7. 실행 결과
 
-### 7.1 Client 실행 화면
+Client 실행 화면 - 목적지 및 짐 무게 입력 화면
 
-( 필요한 자료 이름 )
+<img width="951" height="822" alt="image" src="https://github.com/user-attachments/assets/61637723-d07d-47cf-83f2-a630bdb68d54" />
 
-### 7.2 목적지 이동 및 주행 시연
 
-( 필요한 자료 이름 )
+목적지 도착 및 PIN 인증
 
-### 7.3 목적지 도착 및 PIN 인증
+<img width="956" height="821" alt="image" src="https://github.com/user-attachments/assets/4bb056fd-5df5-42ad-a3fb-6eced2cf676b" />
 
-( 필요한 자료 이름 )
-
-### 7.4 통합 시스템 시연 영상
-
-( 필요한 자료 이름 )
 
 ---
 
