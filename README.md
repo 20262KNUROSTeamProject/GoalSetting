@@ -1,5 +1,3 @@
-<img width="640" height="339" alt="이동중 피드백" src="https://github.com/user-attachments/assets/0b8a537c-cc29-481f-b6b8-f1a0787893dd" /># Goalsetting
-
 ## 개요
 
 본 패키지는 **사용자의 요청을 입력받아 목적지 이동부터 요금 계산 및 짐 수령 확인까지 관리하는 Goal Setting 기능**을 담당한다.
@@ -221,8 +219,17 @@ ros2 run goalsetting goalsetting_client
 
 ## 실행 결과
 
+
+
 목적지 및 짐 무게 입력 화면
+
 <img width="640" height="339" alt="목적지 및 짐무게 입력" src="https://github.com/user-attachments/assets/81619237-88ae-44bc-bb68-a691b3e8a01c" />
+
+
+
+
+
+
 
 
 이동 중 피드백
