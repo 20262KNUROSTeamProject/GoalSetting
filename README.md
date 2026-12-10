@@ -1,4 +1,4 @@
-# Goalsetting
+<img width="640" height="339" alt="이동중 피드백" src="https://github.com/user-attachments/assets/0b8a537c-cc29-481f-b6b8-f1a0787893dd" /># Goalsetting
 
 ## 개요
 
@@ -221,14 +221,17 @@ ros2 run goalsetting goalsetting_client
 
 ## 실행 결과
 
-Client 실행 화면 - 목적지 및 짐 무게 입력 화면
+목적지 및 짐 무게 입력 화면
+<img width="640" height="339" alt="목적지 및 짐무게 입력" src="https://github.com/user-attachments/assets/81619237-88ae-44bc-bb68-a691b3e8a01c" />
 
-<img width="951" height="822" alt="image" src="https://github.com/user-attachments/assets/61637723-d07d-47cf-83f2-a630bdb68d54" />
+
+이동 중 피드백
+<img width="640" height="339" alt="이동중 피드백" src="https://github.com/user-attachments/assets/18110096-4fa2-4519-bd87-ef0b8e0483ff" />
 
 
-목적지 도착 및 PIN 인증
+요금 안내 및 PIN 확인 
+<img width="640" height="339" alt="요금 안내 및 pin 확인" src="https://github.com/user-attachments/assets/464fb02a-1f83-4bf5-9a60-403a6e57dc65" />
 
-<img width="956" height="821" alt="image" src="https://github.com/user-attachments/assets/4bb056fd-5df5-42ad-a3fb-6eced2cf676b" />
 
 
 ---
